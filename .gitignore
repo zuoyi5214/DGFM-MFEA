@@ -1,0 +1,14 @@
+# MATLAB
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.mat
+experiments/Results/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
